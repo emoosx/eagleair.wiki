@@ -32,3 +32,7 @@ createdb eagleairdb
 ```
 ./manage.py runserver
 ```
+- When you're done, deactivate
+```
+deactivate
+```
